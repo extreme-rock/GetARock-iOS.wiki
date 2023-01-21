@@ -86,9 +86,9 @@
 
 ### 최대 줄 길이
 
-- 한 줄은 최대 140자를 넘지 않아야 합니다. 
+- 한 줄은 최대 120자를 넘지 않아야 합니다. 
 
-    Xcode의 **Preferences → Text Editing → Display**의 'Page guide at column' 옵션을 활성화하고 140자로 설정하면 편리합니다.
+    Xcode의 **Preferences → Text Editing → Display**의 'Page guide at column' 옵션을 활성화하고 120자로 설정하면 편리합니다.
 
 ### 빈 줄
 
